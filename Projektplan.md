@@ -6,7 +6,11 @@ Ideenfindung u. Teamorganisation
 
 18.10 15 Uhr -- Meetup Verlegt auf 19.
 
+20.10 Ausformulierung Exposé
+
 22.10 -- Exposé u Domänenmodell
+         Exposé verfeinern und Spielersuche Domänenmodell anfertigen
+
 
 ### Week 2:
 29.10 -- Stakeholderanalyse
