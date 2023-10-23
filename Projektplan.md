@@ -13,6 +13,9 @@ Ideenfindung u. Teamorganisation
 
 
 ### Week 2:
+Überarbeitung der Domänenmodelle - Frederik, Esra
+Stakeholderanalyse anfangen - Chenghua
+
 29.10 -- Stakeholderanalyse
 
 ### Week 3:
