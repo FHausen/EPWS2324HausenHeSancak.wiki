@@ -19,7 +19,7 @@ Stakeholderanalyse anfangen - Chenghua
 29.10 -- Stakeholderanalyse
 
 ### Week 3:
-5.10 -- Anforderungen
+5.10 -- Stakeholder weiter ausarbeiten & Anforderungen
 
 ### Week 4:
 12.10 -- Projektrisiken u. Auditfolien
