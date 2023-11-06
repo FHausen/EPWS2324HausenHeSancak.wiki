@@ -22,7 +22,7 @@ Stakeholderanalyse anfangen - Chenghua
 
 2.11 -- Stakeholder weiter ausarbeiten
 
-5.11 -- Anforderungen definieren
+5.11 -- Anforderungen definieren - alle, kurze Marktanalyse - Frederik, Projektrisiken - Esra
 
 ### Week 4:
 12.10 -- Projektrisiken u. Auditfolien
