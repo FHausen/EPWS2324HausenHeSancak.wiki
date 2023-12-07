@@ -1,3 +1,5 @@
+## Audit 1
+
 ### Week 0:
 Ideenfindung u. Teamorganisation
 
@@ -30,4 +32,39 @@ Feedback zu Stakeholder einarbeiten - Esra
 Feedback zu Anforderungen einarbeiten - Chenghua
 Projektrisike weiter ausarbeiten - Frederik
 
-9.10 -- Projektrisiken u. Auditfolien
+9.11 -- Projektrisiken u. Auditfolien
+
+## Audit 2
+
+### Week 5:
+
+Einarbeitung von Feedback - alle
+
+### Week 6:
+
+User Profiles - Esra
+Use Case Szenarien - Chenghua
+Datenbank Recherche - Frederik
+
+### Week 7:
+
+User Profiles zu Personas - Esra
+Algorithmus recherche und PoC - Chenghua
+BGG issue, Mechaniken zu Genres einteilen - Frederik
+
+### Week 8:
+
+Personas witer bearbeiten - Esra
+Algorithmus PoC verfeinern - Chenghua
+Datenbank PoCs - Frederik
+Auditfolien vorbereiten - alle
+
+## Audit 3
+
+### Week 9:
+
+### Week 10:
+
+### Week 11:
+
+### Week 12:
