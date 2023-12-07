@@ -63,8 +63,16 @@ Auditfolien vorbereiten - alle
 
 ### Week 9:
 
+22.01.14 Modellierung von Datenstruktur/Klassenmodellierung
+
 ### Week 10:
+
+07.01.24 Algorithmus PoC durchgeführt
 
 ### Week 11:
 
+14.01.24 DB PoCs durchgeführt, Spezifizierte Use Cases
+
 ### Week 12:
+
+18.01 Auditfolien
