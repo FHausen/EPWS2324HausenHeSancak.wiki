@@ -54,7 +54,7 @@ BGG issue, Mechaniken zu Genres einteilen - Frederik
 
 ### Week 8:
 
-Personas witer bearbeiten - Esra
+Personas weiter bearbeiten - Esra
 Algorithmus PoC verfeinern - Chenghua
 Datenbank PoCs - Frederik
 Auditfolien vorbereiten - alle
@@ -63,7 +63,7 @@ Auditfolien vorbereiten - alle
 
 ### Week 9:
 
-22.01.14 Modellierung von Datenstruktur/Klassenmodellierung
+22.12.23 Modellierung von Datenstruktur/Klassenmodellierung
 
 ### Week 10:
 
@@ -75,4 +75,4 @@ Auditfolien vorbereiten - alle
 
 ### Week 12:
 
-18.01 Auditfolien
+18.01.24 Auditfolien
