@@ -1,1 +1,1 @@
-Grundsätzlich wurde das Ziel ein System mit Vorschlagsalgorithmus im Prototypen verwirklicht. Die Community Features wurden konyipiert allerdings nicht im Prototypen implementiert.
+Grundsätzlich wurde das Ziel ein System mit Vorschlagsalgorithmus zu entwickeln im Prototypen verwirklicht. Die Community Features wurden konyipiert allerdings nicht im Prototypen implementiert.
