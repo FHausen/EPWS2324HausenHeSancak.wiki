@@ -97,7 +97,7 @@ Auditfolien vorbereiten - alle
 
 ### Week 17: 
 
-21.02.2024 -- Erstellung des Posters in der Gruppe 
+21.02.2024 -- Erstellung des Posters als Gruppe 
 
-22.02.2024 -- Restlichen Aufgaben für die Auditabgabe
+22.02.2024 -- Bearbeitung der restlichen Aufgaben für die Auditabgabe
 
