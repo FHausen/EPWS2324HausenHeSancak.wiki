@@ -76,3 +76,26 @@ Auditfolien vorbereiten - alle
 ### Week 12:
 
 18.01.24 Auditfolien
+
+## Audit 4
+
+### Week 13:
+
+25.01
+
+### Week 14: 
+
+01.02
+
+### Week 15: 
+
+08.02
+
+### Week 16: 
+
+15.02
+
+### Week 17: 
+
+22.02
+
