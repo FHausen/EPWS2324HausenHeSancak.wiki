@@ -99,5 +99,5 @@ Auditfolien vorbereiten - alle
 
 21.02.2024 - Erstellung des Posters in der Gruppe 
 
-22.02.2024 - Auditabgabe
+22.02.2024 - Restlichen Aufgaben für die Auditabgabe
 
