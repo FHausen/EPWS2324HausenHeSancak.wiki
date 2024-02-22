@@ -4,7 +4,7 @@
 Ideenfindung u. Teamorganisation
 
 ### Week 1:
-16.10 -18.10.2023 -- Individuelle Recherche
+16.10 - 18.10.2023 -- Individuelle Recherche
 
 18.10.2023 15 Uhr -- Meetup Verlegt auf 19.10.2023
 
@@ -81,23 +81,23 @@ Auditfolien vorbereiten - alle
 
 ### Week 13:
 
-Einarbeitung der verteilten Aufgaben
+Bearbeitung der verteilten Aufgaben
 
 ### Week 14: 
 
-Einarbeitung der verteilten Aufgaben
+Bearbeitung der verteilten Aufgaben
 
 ### Week 15: 
 
-08.02.2024 - Besprechung als Gruppe über den Stand des Projekts 
+Bearbeitung der verteilten Aufgaben
 
 ### Week 16: 
 
-15.02.2024 - 
+17.02.2024 -- Besprechung als Gruppe über den Stand des Projekts 
 
 ### Week 17: 
 
-21.02.2024 -- Erstellung des Posters als Gruppe und Bearbeitung der Aufgaben
+21.02.2024 -- Erstellung des Posters als Gruppe
 
 22.02.2024 -- Bearbeitung der restlichen Aufgaben für die Auditabgabe
 
