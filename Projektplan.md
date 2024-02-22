@@ -4,13 +4,13 @@
 Ideenfindung u. Teamorganisation
 
 ### Week 1:
-16.10-18.10.2023 - Individuelle Recherche
+16.10 -18.10.2023 -- Individuelle Recherche
 
-18.10.2023 15 Uhr - Meetup Verlegt auf 19.10.2023
+18.10.2023 15 Uhr -- Meetup Verlegt auf 19.10.2023
 
-20.10.2023 - Ausformulierung Exposé
+20.10.2023 -- Ausformulierung Exposé
 
-22.10.2023 - Exposé u Domänenmodell
+22.10.2023 -- Exposé u Domänenmodell
          Exposé verfeinern und Spielersuche Domänenmodell anfertigen
 
 
@@ -22,9 +22,9 @@ Stakeholderanalyse anfangen - Chenghua
 
 ### Week 3:
 
-02.11.2023 - Stakeholder weiter ausarbeiten
+02.11.2023 -- Stakeholder weiter ausarbeiten
 
-05.11.2023 - Anforderungen definieren - alle, kurze Marktanalyse - Frederik, Projektrisiken - Esra
+05.11.2023 -- Anforderungen definieren - alle, kurze Marktanalyse - Frederik, Projektrisiken - Esra
 
 ### Week 4:
 
@@ -32,7 +32,7 @@ Feedback zu Stakeholder einarbeiten - Esra
 Feedback zu Anforderungen einarbeiten - Chenghua
 Projektrisike weiter ausarbeiten - Frederik
 
-09.11.2023 - Projektrisiken u. Auditfolien
+09.11.2023 -- Projektrisiken u. Auditfolien
 
 ## Audit 2
 
@@ -63,7 +63,7 @@ Auditfolien vorbereiten - alle
 
 ### Week 9:
 
-22.12.2023 - Modellierung von Datenstruktur/Klassenmodellierung
+22.12.2023 -- Modellierung von Datenstruktur/Klassenmodellierung
 
 ### Week 10:
 
@@ -71,11 +71,11 @@ Auditfolien vorbereiten - alle
 
 ### Week 11:
 
-14.01.2024 - DB PoCs durchgeführt, Spezifizierte Use Cases
+14.01.2024 -- DB PoCs durchgeführt, Spezifizierte Use Cases
 
 ### Week 12:
 
-18.01.2024 - Auditfolien
+18.01.2024 -- Auditfolien
 
 ## Audit 4
 
@@ -97,7 +97,7 @@ Auditfolien vorbereiten - alle
 
 ### Week 17: 
 
-21.02.2024 - Erstellung des Posters in der Gruppe 
+21.02.2024 -- Erstellung des Posters in der Gruppe 
 
-22.02.2024 - Restlichen Aufgaben für die Auditabgabe
+22.02.2024 -- Restlichen Aufgaben für die Auditabgabe
 
