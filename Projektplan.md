@@ -81,15 +81,15 @@ Auditfolien vorbereiten - alle
 
 ### Week 13:
 
-25.01.2024 - 
+Einarbeitung der verteilten Aufgaben
 
 ### Week 14: 
 
-01.02.2024 - 
+Einarbeitung der verteilten Aufgaben
 
 ### Week 15: 
 
-08.02.2024 - 
+08.02.2024 - Besprechung als Gruppe über den Stand des Projekts 
 
 ### Week 16: 
 
@@ -97,7 +97,7 @@ Auditfolien vorbereiten - alle
 
 ### Week 17: 
 
-21.02.2024 -- Erstellung des Posters als Gruppe 
+21.02.2024 -- Erstellung des Posters als Gruppe und Bearbeitung der Aufgaben
 
 22.02.2024 -- Bearbeitung der restlichen Aufgaben für die Auditabgabe
 
