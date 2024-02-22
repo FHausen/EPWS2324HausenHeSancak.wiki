@@ -63,39 +63,39 @@ Auditfolien vorbereiten - alle
 
 ### Week 9:
 
-22.12.23 Modellierung von Datenstruktur/Klassenmodellierung
+22.12.2023 - Modellierung von Datenstruktur/Klassenmodellierung
 
 ### Week 10:
 
-07.01.24 Algorithmus PoC durchgeführt
+07.01.2024 - Algorithmus PoC durchgeführt
 
 ### Week 11:
 
-14.01.24 DB PoCs durchgeführt, Spezifizierte Use Cases
+14.01.2024 - DB PoCs durchgeführt, Spezifizierte Use Cases
 
 ### Week 12:
 
-18.01.24 Auditfolien
+18.01.2024 - Auditfolien
 
 ## Audit 4
 
 ### Week 13:
 
-25.01
+25.01.2024 - 
 
 ### Week 14: 
 
-01.02
+01.02.2024 - 
 
 ### Week 15: 
 
-08.02
+08.02.2024 - 
 
 ### Week 16: 
 
-15.02
+15.02.2024 - 
 
 ### Week 17: 
 
-22.02
+22.02.2024 - 
 
